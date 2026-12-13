@@ -1,17 +1,17 @@
 #include <stdio.h>
 int main()
 {
-    int n, t, r = 0, rem;
+    int n, t, rev = 0, rem;
     printf("By Prakhar Saxena\nEnter a number: ");
     scanf("%d", &n);
     t = n;
     while(n > 0)
     {
         rem = n % 10;
-        r = r * 10 + rem;
+        rev = rev * 10 + rem;
         n = n / 10;
     }
-    if(t == r)
+    if(t == rev)
         printf("It is Palindrome Number");
     else
         printf("It is not Palindrome Number");
